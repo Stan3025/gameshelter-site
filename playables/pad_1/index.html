@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <meta name="ad.orientation" content="portrait">
+  <title>Find the Differences</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="ad" class="ad">
+    <div class="background-glow"></div>
+
+    <section class="hud" aria-label="Game status">
+      <div class="hud-title">FIND 9 DIFFERENCES</div>
+      <div class="hud-progress">
+        <div id="progressDots" class="progress-dots" aria-hidden="true"></div>
+        <div id="counter" class="counter">0 / 9</div>
+      </div>
+    </section>
+
+    <section id="gameStage" class="game-stage" aria-label="Spot the differences game">
+      <div class="scene" data-scene="top">
+        <img
+          id="topImage"
+          class="scene-image"
+          src="assets/scene_top.jpg"
+          alt="First bedroom scene"
+          draggable="false"
+        >
+        <div class="marker-layer" aria-hidden="true"></div>
+        <div class="feedback-layer" aria-hidden="true"></div>
+      </div>
+
+      <div class="divider">
+        <span>Tap either picture</span>
+      </div>
+
+      <div class="scene" data-scene="bottom">
+        <img
+          id="bottomImage"
+          class="scene-image"
+          src="assets/scene_bottom.jpg"
+          alt="Second bedroom scene"
+          draggable="false"
+        >
+        <div class="marker-layer" aria-hidden="true"></div>
+        <div class="feedback-layer" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <button id="soundToggle" class="sound-toggle" type="button" aria-label="Mute sound">🔊</button>
+
+    <audio id="bgm" src="assets/audio/bgm.mp3" preload="auto" loop></audio>
+    <audio id="sfxCorrect" src="assets/audio/correct.mp3" preload="auto"></audio>
+    <audio id="sfxWrong" src="assets/audio/wrong.mp3" preload="auto"></audio>
+    <audio id="sfxWin" src="assets/audio/win.mp3" preload="auto"></audio>
+
+    <section id="winOverlay" class="win-overlay" aria-hidden="true">
+      <div class="win-card">
+        <div class="win-stars">★ ★ ★ ★ ★</div>
+        <h1>You found them!</h1>
+        <p>More picture puzzles are waiting in the full game.</p>
+        <button id="ctaButton" class="cta-button" type="button">PLAY NOW</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>

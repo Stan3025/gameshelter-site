@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <meta name="ad.orientation" content="portrait">
+  <title>Emma - Find the Differences</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="ad" class="ad">
+    <section id="hud" class="hud" aria-label="Game status">
+      <div class="hud-copy">
+        <div class="hud-title">FIND 12 DIFFERENCES</div>
+        <div class="hud-progress">
+          <div id="progressDots" class="progress-dots" aria-hidden="true"></div>
+          <div id="counter" class="counter">0 / 12</div>
+        </div>
+      </div>
+      <button id="soundToggle" class="sound-toggle" type="button" aria-label="Mute sound">🔊</button>
+    </section>
+
+    <section id="gameStage" class="game-stage" aria-label="Spot the differences game">
+      <div class="scene" data-scene="top">
+        <img id="topImage" class="scene-image" src="assets/scene_top.jpg" alt="First beach scene" draggable="false">
+        <div class="marker-layer" aria-hidden="true"></div>
+        <div class="feedback-layer" aria-hidden="true"></div>
+      </div>
+
+      <div class="divider"><span>Tap either picture</span></div>
+
+      <div class="scene" data-scene="bottom">
+        <img id="bottomImage" class="scene-image" src="assets/scene_bottom.jpg" alt="Second beach scene" draggable="false">
+        <div class="marker-layer" aria-hidden="true"></div>
+        <div class="feedback-layer" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <section id="introOverlay" class="overlay intro-overlay visible" aria-hidden="false">
+      <div class="intro-card">
+        <div class="eyebrow">QUICK CHALLENGE</div>
+        <h1>Can you spot all 12 differences?</h1>
+        <p>Look closely. Every detail matters.</p>
+        <button id="startButton" class="primary-button" type="button">START · 5</button>
+        <div class="auto-start-note">Game starts automatically</div>
+      </div>
+    </section>
+
+    <section id="winOverlay" class="overlay win-overlay" aria-hidden="true">
+      <div class="result-stack">
+        <div class="win-card">
+          <div class="win-stars">★ ★ ★ ★ ★</div>
+          <div class="eyebrow">AMAZING!</div>
+          <h1 id="rankHeadline">You beat 92% of players</h1>
+          <p id="missSummary">Only 2 empty taps.</p>
+          <button id="ctaButton" class="primary-button" type="button">PLAY NOW</button>
+        </div>
+        <section class="story-reel" aria-label="More stories from Emma's life">
+          <div class="story-title">Unlock more stories from Emma’s life</div>
+          <div class="story-carousel" aria-hidden="true">
+            <div class="story-track">
+              <div class="story-set">
+                <div class="story-card"><img src="assets/stories/story_01.jpg" alt=""></div>
+                <div class="story-card"><img src="assets/stories/story_02.jpg" alt=""></div>
+                <div class="story-card"><img src="assets/stories/story_03.jpg" alt=""></div>
+                <div class="story-card"><img src="assets/stories/story_04.jpg" alt=""></div>
+                <div class="story-card"><img src="assets/stories/story_05.jpg" alt=""></div>
+              </div>
+              <div class="story-set" aria-hidden="true">
+                <div class="story-card"><img src="assets/stories/story_01.jpg" alt=""></div>
+                <div class="story-card"><img src="assets/stories/story_02.jpg" alt=""></div>
+                <div class="story-card"><img src="assets/stories/story_03.jpg" alt=""></div>
+                <div class="story-card"><img src="assets/stories/story_04.jpg" alt=""></div>
+                <div class="story-card"><img src="assets/stories/story_05.jpg" alt=""></div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <audio id="bgm" src="assets/audio/bgm.mp3" preload="auto" loop></audio>
+    <audio id="sfxCorrect" src="assets/audio/correct.mp3" preload="auto"></audio>
+    <audio id="sfxWrong" src="assets/audio/wrong.mp3" preload="auto"></audio>
+    <audio id="sfxWin" src="assets/audio/win.mp3" preload="auto"></audio>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>

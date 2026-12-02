@@ -1,4 +1,4 @@
-# CAS.ai Updated Jul 29, 2026
+﻿# CAS.ai Updated Jul 29, 2026
 OwnerDomain=cas.ai
 cas.ai, 922e6092, DIRECT
 #=== GoogleAds Apr 27, 2026
@@ -5835,3 +5835,5 @@ yieldmo.com, 3746143199094055132, RESELLER
 yieldmo.com, 2719019867620450718, RESELLER
 zetaglobal.net, 546, RESELLER
 zetaglobal.net, 891, RESELLER
+# Game Shelter - Direct AdMob
+google.com, pub-6537863227639761, DIRECT, f08c47fec0942fa0
